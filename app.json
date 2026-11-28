@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "ChronoScript",
+    "slug": "chronoscript",
+    "scheme": "chronoscript",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "bundleIdentifier": "com.yourname.chronoscript",
+      "infoPlist": { "NSFaceIDUsageDescription": "Unlock ChronoScript with Face ID." }
+    },
+    "android": {
+      "package": "com.yourname.chronoscript",
+      "permissions": ["POST_NOTIFICATIONS", "USE_BIOMETRIC", "RECORD_AUDIO", "SCHEDULE_EXACT_ALARM"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      ["expo-notifications", { "color": "#6366f1" }],
+      ["expo-local-authentication", { "faceIDPermission": "Unlock ChronoScript with Face ID." }]
+    ],
+    "experiments": { "typedRoutes": true }
+  }
+}
